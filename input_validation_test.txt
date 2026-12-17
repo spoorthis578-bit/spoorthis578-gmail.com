@@ -1,0 +1,25 @@
+INPUT VALIDATION TEST REPORT
+
+Application: OWASP Juice Shop
+
+Objective:
+To observe how the application handles unusual search input.
+
+Test Procedure:
+1. Opened the Juice Shop homepage.
+2. Located the search option.
+3. Entered a special-character test string.
+4. Observed the application response.
+
+Expected Result:
+The application should handle unusual input safely.
+
+Actual Result:
+To be recorded based on the observed response.
+
+Security Category:
+OWASP A05 - Injection.
+
+Conclusion:
+Input validation is important for preventing injection vulnerabilities.
+
