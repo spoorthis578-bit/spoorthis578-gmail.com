@@ -1,0 +1,41 @@
+WEB APPLICATION SECURITY – DEMO WALKTHROUGH
+
+1. INTRODUCTION
+
+This project demonstrates basic web application security testing using OWASP Juice Shop.
+
+2. ENVIRONMENT SETUP
+
+- Installed Docker in Ubuntu.
+- Downloaded OWASP Juice Shop.
+- Started the application using Docker.
+- Accessed the application through localhost.
+
+3. HTTP ANALYSIS
+
+Used Chrome Developer Tools to observe HTTP requests, methods and response status codes.
+
+4. AUTHENTICATION TESTING
+
+Opened the login page and tested invalid login credentials.
+
+5. COOKIES AND SESSIONS
+
+Used the Application tab in Developer Tools to examine cookie properties.
+
+6. INPUT VALIDATION
+
+Tested unusual search input and observed the application's response.
+
+7. SECURITY ANALYSIS
+
+Reviewed the OWASP Top 10 – 2025 security risks.
+
+8. REMEDIATION
+
+Prepared recommendations for improving authentication, access control, input validation and cookie security.
+
+9. CONCLUSION
+
+The project provided practical experience in understanding web application security and basic vulnerability assessment.
+

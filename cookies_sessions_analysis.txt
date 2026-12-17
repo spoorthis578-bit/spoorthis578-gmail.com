@@ -1,0 +1,23 @@
+COOKIES AND SESSIONS ANALYSIS
+
+Application: OWASP Juice Shop
+
+Objective:
+To understand how cookies and sessions are used in web applications.
+
+Tools Used:
+Google Chrome Developer Tools – Application Tab.
+
+Observations:
+
+1. Cookies are small pieces of data stored by the browser.
+2. Cookies help websites maintain user-related information.
+3. Sessions help maintain user activity across multiple requests.
+4. Cookie properties include Name, Domain, Path, Expires, HttpOnly, Secure and SameSite.
+5. HttpOnly helps prevent JavaScript access to cookies.
+6. Secure restricts cookies to secure HTTPS connections.
+7. SameSite helps control cross-site cookie transmission.
+
+Conclusion:
+Cookies and sessions are important components of web application authentication and security.
+

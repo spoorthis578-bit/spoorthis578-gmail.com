@@ -1,0 +1,21 @@
+OWASP Juice Shop - Authentication Analysis
+
+Application: OWASP Juice Shop
+
+Testing Area: Login Functionality
+
+Observations:
+
+1. The application provides a login interface.
+2. Users are required to enter an email address.
+3. Users are required to enter a password.
+4. The login form provides an authentication mechanism.
+5. The application also provides account recovery functionality.
+
+Purpose:
+To understand how web application authentication works
+and identify possible security weaknesses.
+
+Testing Environment:
+Local OWASP Juice Shop installation.
+

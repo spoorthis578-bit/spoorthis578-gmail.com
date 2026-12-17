@@ -1,0 +1,39 @@
+OWASP TOP 10 – 2025 ANALYSIS
+
+Application: OWASP Juice Shop
+
+1. Broken Access Control
+Unauthorized users accessing restricted resources.
+
+2. Security Misconfiguration
+Incorrect security settings in an application.
+
+3. Software Supply Chain Failures
+Security problems involving software dependencies and components.
+
+4. Cryptographic Failures
+Improper protection of sensitive information.
+
+5. Injection
+Untrusted input being interpreted as commands or queries.
+
+6. Insecure Design
+Security weaknesses caused by poor application design.
+
+7. Authentication Failures
+Weaknesses in login and identity verification.
+
+8. Software or Data Integrity Failures
+Failure to verify the integrity of software or data.
+
+9. Security Logging and Alerting Failures
+Insufficient monitoring and security alerts.
+
+10. Mishandling of Exceptional Conditions
+Improper handling of errors and unexpected situations.
+
+Conclusion:
+The OWASP Top 10 provides a framework for understanding
+and identifying common web application security risks.
+cd ~/Module_03_Web_Application_Security/OWASP_Analysis
+

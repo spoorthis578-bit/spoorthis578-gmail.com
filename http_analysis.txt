@@ -1,0 +1,25 @@
+HTTP REQUEST AND RESPONSE ANALYSIS
+
+Application: OWASP Juice Shop
+Environment: Localhost
+
+Objective:
+To understand HTTP communication between a browser
+and a web application.
+
+Tools Used:
+Google Chrome Developer Tools - Network Tab.
+
+Observations:
+
+1. The browser sends HTTP requests to the web server.
+2. The server responds to these requests.
+3. GET requests are used to retrieve information.
+4. POST requests are used to submit information.
+5. HTTP status codes indicate the result of requests.
+6. The Network tab displays request and response details.
+
+Conclusion:
+HTTP request and response communication is essential
+for web application functionality and security testing.
+
